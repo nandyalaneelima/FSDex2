@@ -6,7 +6,6 @@ app.set('view engine', 'ejs');
 
 // Middleware to read form data
 app.use(express.urlencoded({ extended: true }));
-
 // Display registration form
 app.get('/', (req, res) => {
     res.render('register');
